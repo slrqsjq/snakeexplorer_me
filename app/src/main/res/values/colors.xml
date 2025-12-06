@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 自定义渐变色 -->
+    <color name="gradient_start">#667eea</color>
+    <color name="gradient_end">#764ba2</color>
+    <color name="gradient_start_light">#f093fb</color>
+    <color name="gradient_end_light">#f5576c</color>
+
+    <!-- 果子颜色 -->
+    <color name="apple_red">#FF5252</color>
+    <color name="apple_green">#69F0AE</color>
+    <color name="apple_blue">#448AFF</color>
+    <color name="apple_yellow">#FFD740</color>
+    <color name="apple_purple">#E040FB</color>
+
+    <!-- 游戏元素 -->
+    <color name="wall_color">#424242</color>
+    <color name="ground_color">#8BC34A</color>
+    <color name="grass_color">#4CAF50</color>
+    <color name="snake_head">#FF6F00</color>
+    <color name="snake_body">#FFA726</color>
+</resources>

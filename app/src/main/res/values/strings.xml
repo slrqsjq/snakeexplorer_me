@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">贪食蛇探索</string>
+    <string name="start_game">开始游戏</string>
+    <string name="settings">设置</string>
+    <string name="about">关于</string>
+    <string name="game_title">探索迷宫</string>
+    <string name="time_left">剩余时间: %d 秒</string>
+    <string name="score">得分: %d</string>
+    <string name="penalty_title">碰壁惩罚</string>
+    <string name="reward_title">获得奖励</string>
+    <string name="confirm">完成</string>
+    <string name="settings_title">游戏设置</string>
+    <string name="penalty_settings">碰壁惩罚设置</string>
+    <string name="reward_settings">果子奖励设置</string>
+    <string name="time_limit">时间限制(秒)</string>
+    <string name="map_size">地图大小</string>
+    <string name="save_settings">保存设置</string>
+    <string name="red_apple">红色果子奖励</string>
+    <string name="green_apple">绿色果子奖励</string>
+    <string name="blue_apple">蓝色果子奖励</string>
+    <string name="yellow_apple">黄色果子奖励</string>
+    <string name="purple_apple">紫色果子奖励</string>
+    <string name="penalty_hint">每行输入一条惩罚内容</string>
+    <string name="reward_hint">输入奖励内容</string>
+    <string name="default_penalty">做10个深蹲\n朗读一首诗\n唱一首歌\n做20个俯卧撑\n跳绳100下</string>
+    <string name="game_over">游戏结束</string>
+    <string name="time_up">时间到！</string>
+</resources>

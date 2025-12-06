@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="@drawable/dialog_background">
+
+    <!-- 奖励图标 -->
+    <ImageView
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="center"
+        android:src="@android:drawable/btn_star_big_on"
+        android:tint="#FFD740"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎉 获得奖励"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/gradient_start"
+        android:layout_gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- 分隔线 -->
+    <View
+        android:layout_width="80dp"
+        android:layout_height="4dp"
+        android:background="@color/gradient_start"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- 奖励内容卡片 -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardBackgroundColor="#E8F5E9"
+        app:cardElevation="4dp"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:id="@+id/tvRewardContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="获得红宝石一颗"
+            android:textSize="20sp"
+            android:textColor="#2E7D32"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="24dp"
+            android:minHeight="100dp"/>
+    </androidx.cardview.widget.CardView>
+
+    <!-- 确认按钮 -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConfirmReward"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="太棒了！"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:cornerRadius="30dp"
+        app:backgroundTint="@color/gradient_start"/>
+
+</LinearLayout>
